@@ -1,7 +1,7 @@
-"""All 36 tables as SQLAlchemy 2 models.
+"""All 38 tables as SQLAlchemy 2 models.
 
 The schema itself is created by the hand-written Alembic revisions in
-``migrations/versions/`` (``0001_initial.py`` … ``0014_family_questionnaires.py``); these
+``migrations/versions/`` (``0001_initial.py`` … ``0015_child_questions.py``); these
 models must mirror them (tests/test_migrations.py checks that every column
 exists in both).
 
@@ -908,5 +908,30 @@ class FamilyQuestionnaire(Base):
     child_id: Mapped[uuid.UUID] = _child_fk()
     kind: Mapped[str] = mapped_column(Text, nullable=False)
     answers: Mapped[dict] = mapped_column(JSONB, nullable=False)
+    created_by: Mapped[uuid.UUID | None] = _user_fk()
+    created_at: Mapped[datetime] = _created()
+
+
+class QuestionTopicConsent(Base):
+    """Noting question topics is on for this child while the row exists (services/questions.py, 0015)."""
+
+    __tablename__ = "question_topic_consents"
+
+    child_id: Mapped[uuid.UUID] = mapped_column(UUID(as_uuid=True), ForeignKey("children.id", ondelete="CASCADE"), primary_key=True)
+    enabled_by: Mapped[uuid.UUID | None] = _user_fk()
+    enabled_by_role: Mapped[str] = mapped_column(Text, nullable=False)
+    enabled_at: Mapped[datetime] = _created()
+
+
+class QuestionTopic(Base):
+    """A topic a child asked about on a day (0015): interest key and curated answer key, never the question."""
+
+    __tablename__ = "question_topics"
+
+    id: Mapped[uuid.UUID] = _pk()
+    child_id: Mapped[uuid.UUID] = _child_fk()
+    topic: Mapped[str] = mapped_column(Text, nullable=False)
+    answer_key: Mapped[str] = mapped_column(Text, nullable=False)
+    asked_on: Mapped[date] = mapped_column(Date, nullable=False)
     created_by: Mapped[uuid.UUID | None] = _user_fk()
     created_at: Mapped[datetime] = _created()

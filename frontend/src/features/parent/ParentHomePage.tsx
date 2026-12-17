@@ -8,6 +8,7 @@ import { Card, CardBody, CardFooter } from "@/components/ui/Card";
 import { Chip, toneGlyph } from "@/components/ui/Chip";
 import { BlockCluster, EmptyState } from "@/components/ui/EmptyState";
 import { ParentJourneyCard } from "@/features/family";
+import { TopicsCard } from "@/features/questions";
 import { PeopleStrip } from "@/features/people";
 import { DONE_STEP, LAST_STEP, profileUrl, type QProfile } from "@/features/wizard/questionnaire";
 import { PageSkeleton } from "@/components/ui/Spinner";
@@ -141,6 +142,7 @@ function ChildCard({ child: listed }: { child: ParentChild }) {
         <PeopleStrip childId={child.id} childName={name} />
         <QuestionnaireStatus q={questionnaire} />
         <ParentJourneyCard childId={child.id} />
+        <TopicsCard childId={child.id} childName={name} />
       </CardBody>
       <CardFooter className="justify-stretch bg-tray sm:justify-end">
         <QuestionnaireLink childId={child.id} q={questionnaire} />

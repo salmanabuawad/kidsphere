@@ -67,3 +67,8 @@ Decided by the lead after the critique (critique.json). The product owner asked 
 - **Parent Copilot**: curated guidance only (`app/data/guidance/guidance.json`, 6 situations, educators must review the texts), a fixed safety answer first, local AI only for adapting the matched article (names masked), never Claude, the question is not stored.
 - **Situations** (Event -> Interpretation -> Emotion -> Response): `app/data/scenarios.json` (5 ready ones linked to goals, 8 feelings) or the teacher's own words; `AIContext.scenario`.
 - **Routines** (0013): picture schedules by parents or staff; **pilot questionnaires and overview** (0014): descriptive answers at the start and the end of a journey; `GET /family-overview` gives staff plain counts within their scope, never per child, never percentages; the page says the counts are not evidence of effectiveness.
+
+## F. Ask (2026-12-17; from the NAVE Questions Engine directive v0.8, adapted to these rules)
+- **Ask** (`/ask`, migration 0015): the adult types a child's own question; fixed routes first (safety, help_now, own_health, worry → a script for the child and a note for the adult), then a curated answer (`app/data/questions/answers.json`, sample texts that educators must review), else `not_sure`. No AI, no recording, the question is not stored.
+- **Question topics:** opt-in per child (`question_topic_consents`), topic per curated answer and day (`question_topics`), "growing" at 3 notes on ≥ 2 days, 180-day expiry, removable, switching off deletes all. Never the profile, never an observation, never in `AIContext`.
+- Not built (needs a product decision): voice input, a hospital/Care module and staff answer loop, AI-written answers, Flutter apps. See docs/questions/ASK.md.

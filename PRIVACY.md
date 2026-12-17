@@ -21,6 +21,7 @@ KidSphere stores sensitive information about young children. It is an educationa
 | Generation jobs | `generation_jobs` | A content request waiting for the local AI (the same fields as a generate request, no free text about the child) and the ids it produced. Deleted with the child. |
 | Family routines | `family_routines` | Picture schedules (a title and 2-12 steps of an emoji and a short label) made by the child's parents or staff. Never sent to any AI provider. Deleted with the child. |
 | Family questionnaires | `family_questionnaires` | A parent's answers at the start and the end of a family journey (one option per question, descriptive, never scored). Shown to staff only as counts per option, never per child. Never sent to any AI provider. |
+| Question topics (Ask) | `question_topic_consents`, `question_topics` | Only while a parent or staff member has switched it on for the child, with the family's agreement: who switched it on and when, and per curated answer and day the topic key (an `interests` key) and the answer key. Never the question text. Notes older than 180 days are deleted; switching off deletes them all. Never sent to any AI provider, never an observation, never changes the profile. Deleted with the child. |
 | Sessions | `sessions` | The sha256 of the session token, the expiry and the user agent. |
 | Audit log | `audit_log` | Who did what, with ids, keys and field names only. It never holds observation text, answers or content. |
 
@@ -159,3 +160,10 @@ The metadata contains only ids, keys and field names. Read a child's history on 
 
 - **Local AI** (Settings > AI > Local AI): the same minimised, pseudonymous context as for Claude is sent to an OpenAI-compatible server the organisation runs itself (LOCAL_AI_BASE_URL). Nothing goes to an external provider in this mode.
 - **Parent Copilot** (`POST /api/copilot/ask`): the parent's question is checked for safety concerns first (a fixed answer with emergency and welfare numbers; no AI call). Otherwise it is matched to curated guidance. Only when the effective AI mode is **local** is the question sent to the model, with the child's, other children's and adults' names masked, together with the child's age in years and the matched guidance article. It is never sent to Claude or any external provider. The question is not stored; the audit row holds only the kind of answer, the article key, the source and the language.
+
+## Ask (a child's own questions)
+
+- **What happens:** `POST /api/questions/ask` routes the typed question with fixed keyword lists (safety, help now, own health, worry) and otherwise matches it to a curated answer in `backend/app/data/questions/answers.json`. **No AI provider is called**, local or external, and nothing is generated.
+- **Not stored:** the question text is neither stored nor logged. The audit row `question.ask` holds the route, the answer key and version, the language and whether a topic was noted.
+- **No recording:** the adult types the question; there is no microphone or speech recognition (DECISIONS 27). Read-aloud uses the browser's own speech synthesis.
+- **Topics only with consent:** see "Question topics" above. Parents and staff of the child can see, remove and switch them off.

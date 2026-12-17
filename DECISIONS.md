@@ -120,3 +120,15 @@ These are short records of the decisions behind the current implementation. The 
 33. **People and children are never hard-deleted.**
     - **Decision:** users are deactivated and children are archived. Parents are created and linked by an admin (PLAN C).
     - **Why:** history and audit stay consistent. This keeps the MVP small, with no invitations.
+
+## Ask (2026-12-17, adapted from the NAVE "Questions Engine" directive v0.8)
+
+34. **Ask answers a child's own question from curated answers only.**
+    - **Decision:** the adult types the child's question at `/ask`. Fixed keyword routes in en/ar/he come first (safety, help now, own health, worry: a fixed sentence for the child and a note for the adult); otherwise one curated, versioned answer with a follow-up question and a "try together" activity; otherwise an honest "let's find out with a grown-up". No AI call, no open chat, nothing invented.
+    - **Why:** answers to young children must be checked before they are used, and KidSphere answers nothing about a child's health. Curated text is the simplest safe source (like the Parent Copilot).
+35. **No voice input, no hospital module, no new services for Ask.**
+    - **Decision:** the directive's local speech recognition, Care (hospital) staff answer loop, Flutter apps, Redis/Celery and GPU workers are not built. See [docs/questions/ASK.md](docs/questions/ASK.md) for the full list.
+    - **Why:** recording is out of the MVP (27); the stack rules forbid queues and workers; KidSphere is a kindergarten product with no clinical scope (17).
+36. **Question topics are opt-in, separate from the profile and never evidence.**
+    - **Decision:** a per-child switch (parent or staff, with the family's agreement) lets the adult note the topic of a curated answer. A topic is "growing" after 3 notes on at least 2 days; the same answer on the same day counts once; notes expire after 180 days; switching off deletes them. Topics never change the profile, never count as observations and never reach the AI.
+    - **Why:** one question is not an interest, and asking is not learning. The teacher still decides what goes into the profile.

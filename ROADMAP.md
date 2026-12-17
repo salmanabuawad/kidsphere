@@ -43,9 +43,13 @@ This file tracks progress against the phases in spec §42 ([docs/mvp-refocus/SPE
 - The deploy scripts (`remote-deploy.sh`, `deploy-kids.ps1`).
 - Nightly backups of the database and the uploads (`kidsphere-mvp-backup.timer`, the newest 14 kept), plus a dump before every migration.
 
+**Ask (2026-12-17)**
+- `/ask`: a child's own question, typed by the adult, answered from curated answers (11 sample answers in en/ar/he) after fixed routes for safety, help now, own health and worry. Opt-in question topics per child (migration 0015). No AI, no recording. See [docs/questions/ASK.md](docs/questions/ASK.md).
+
 ## Remaining
 
 **Product**
+- **Ask: educator review of the sample answers and scripts** in all three languages (they are marked `review_status: "sample"`), then more answers. Open decisions are listed in [docs/questions/ASK.md](docs/questions/ASK.md).
 - **A real video provider.** Add a branch to `services/video_service.py` once credentials exist, and poll or show `generating/ready/failed` status. Nothing may block on it.
 - **Native-speaker review of the Arabic and Hebrew wording.** This covers the new option labels and the template phrase tables. Also decide on one Hebrew convention for UI strings (slash forms or not). See [docs/terminology.md](docs/terminology.md) §6.
 - **Personalised characters.** Generic characters, animals and interest-based heroes are used today. Characters made from the child or family would need consent (spec §32).

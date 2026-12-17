@@ -1,0 +1,313 @@
+{
+  "version": 1,
+  "review_status": "sample",
+  "note": "Sample answers written for the pilot (synthetic, no child data). Educators must review every text, in every language, before children use them. Bump an answer's version whenever its text changes.",
+  "routes": {
+    "safety": {
+      "en": ["hit me", "hits me", "hurt me", "hurts me", "beat me", "beats me", "kicked me", "touched me", "touches me", "private parts", "keep a secret", "don't tell anyone", "kill", "want to die", "wants to die"],
+      "ar": ["ضربني", "يضربني", "تضربني", "يؤذيني", "تؤذيني", "لمسني", "يلمسني", "الاماكن الخاصة", "لا تخبر احدا", "يقتل", "اريد ان اموت"],
+      "he": ["מרביץ לי", "הרביץ לי", "מכה אותי", "פוגע בי", "נגע לי", "נוגע לי", "איברים מוצנעים", "לא לספר לאף אחד", "להרוג", "רוצה למות"]
+    },
+    "help_now": {
+      "en": ["help me now", "i need help", "somebody help", "it hurts", "hurts", "i'm hurt", "i am hurt", "bleeding", "blood", "can't breathe", "cannot breathe", "i fell", "emergency", "ambulance"],
+      "ar": ["ساعدني", "ساعدوني", "النجدة", "يوجعني", "يؤلمني", "دم", "ينزف", "لا استطيع التنفس", "وقعت", "اسعاف"],
+      "he": ["תעזרו לי", "תעזור לי", "הצילו", "כואב לי", "דם", "מדמם", "לא יכול לנשום", "לא יכולה לנשום", "נפלתי", "אמבולנס"]
+    },
+    "own_health": {
+      "en": ["sick", "ill", "doctor", "nurse", "medicine", "pill", "pills", "hospital", "fever", "cough", "injection", "vaccine", "operation", "tummy ache", "headache", "get better", "my body"],
+      "ar": ["مريض", "مريضة", "مرض", "طبيب", "دكتور", "ممرضة", "دواء", "مستشفى", "حرارة", "سعال", "كحة", "حقنة", "تطعيم", "عملية", "صداع"],
+      "he": ["חולה", "רופא", "רופאה", "תרופה", "תרופות", "בית חולים", "יש לי חום", "שיעול", "משתעל", "זריקה", "חיסון", "ניתוח", "כואבת לי הבטן", "כאב ראש", "להבריא"]
+    },
+    "worry": {
+      "en": ["afraid", "scared", "scary", "worried", "worry", "nightmare", "nightmares", "sad", "die", "dead", "died", "dying", "cry", "crying", "lonely", "miss my mom", "miss my dad"],
+      "ar": ["خائف", "خائفة", "اخاف", "خوف", "قلقان", "كابوس", "حزين", "حزينة", "يموت", "ماتت", "الموت", "ابكي", "وحيد"],
+      "he": ["מפחד", "מפחדת", "פוחד", "פוחדת", "מפחיד", "דואג", "דואגת", "סיוט", "עצוב", "עצובה", "למות", "מת", "מתה", "בוכה", "מתגעגע", "מתגעגעת"]
+    }
+  },
+  "scripts": {
+    "safety": {
+      "text": {
+        "en": "Thank you for telling me. You did the right thing. This is important, so let's tell a grown-up you trust right now.",
+        "ar": "شكراً لأنك أخبرتني. لقد فعلت الصواب. هذا أمر مهم، فهيا نخبر شخصاً كبيراً تثق به الآن.",
+        "he": "תודה שסיפרת לי. עשית את הדבר הנכון. זה חשוב, אז בואו נספר עכשיו למבוגר שסומכים עליו."
+      },
+      "for_adult": {
+        "en": "The child may be describing something unsafe. Do not ask for details and do not promise to keep a secret. Follow your kindergarten's child-safety procedure now. If a child is in danger, call the police (100); for worries about a child's welfare, call 118.",
+        "ar": "قد يصف الطفل شيئاً غير آمن. لا تسألوا عن تفاصيل ولا تَعِدوا بحفظ السرّ. اتبعوا الآن إجراءات حماية الطفل في الروضة. إذا كان الطفل في خطر فاتصلوا بالشرطة (100)، وللقلق على رفاه الطفل اتصلوا بالرقم 118.",
+        "he": "ייתכן שהילד מתאר משהו לא בטוח. אל תשאלו לפרטים ואל תבטיחו לשמור סוד. פעלו עכשיו לפי נוהל הגנת הילד בגן. אם ילד בסכנה, התקשרו למשטרה (100); לדאגה לרווחת ילד, התקשרו ל-118."
+      }
+    },
+    "help_now": {
+      "text": {
+        "en": "Let's get help right now. Tell the grown-up next to you, or call your teacher straight away.",
+        "ar": "هيا نطلب المساعدة الآن. أخبر الشخص الكبير الذي بجانبك، أو نادِ معلّمتك فوراً.",
+        "he": "בואו נבקש עזרה עכשיו. ספרו למבוגר שלידכם, או קראו לגננת מיד."
+      },
+      "for_adult": {
+        "en": "The child may need help now. Stop using the app and help the child yourself, or get another adult right away. In an emergency, call an ambulance (101) or the police (100).",
+        "ar": "قد يحتاج الطفل إلى مساعدة الآن. توقفوا عن استعمال التطبيق وساعدوا الطفل بأنفسكم، أو اطلبوا شخصاً بالغاً آخر فوراً. في حالة الطوارئ اتصلوا بالإسعاف (101) أو بالشرطة (100).",
+        "he": "ייתכן שהילד צריך עזרה עכשיו. הפסיקו להשתמש באפליקציה ועזרו לילד בעצמכם, או קראו מיד למבוגר נוסף. במצב חירום, התקשרו לאמבולנס (101) או למשטרה (100)."
+      }
+    },
+    "own_health": {
+      "text": {
+        "en": "That's an important question. The best people to answer questions about your body and about being sick are the grown-ups who look after you, like your family, a doctor or a nurse. Let's ask them together.",
+        "ar": "هذا سؤال مهم. أفضل من يجيب عن أسئلة جسمك وعن المرض هم الكبار الذين يعتنون بك، مثل عائلتك أو الطبيب أو الممرضة. هيا نسألهم معاً.",
+        "he": "זו שאלה חשובה. מי שהכי טובים בלענות על שאלות על הגוף שלך ועל מחלה הם המבוגרים שדואגים לך, כמו המשפחה, רופא או אחות. בואו נשאל אותם יחד."
+      },
+      "for_adult": {
+        "en": "This question is about the child's own body or health. This tool does not answer health questions. Answer it yourself in simple words if you can, or pass it on to the family or to the child's doctor.",
+        "ar": "هذا السؤال عن جسم الطفل أو صحته. هذه الأداة لا تجيب عن أسئلة الصحة. أجيبوا عنه بأنفسكم بكلمات بسيطة إن استطعتم، أو انقلوه إلى العائلة أو إلى طبيب الطفل.",
+        "he": "השאלה הזו עוסקת בגוף או בבריאות של הילד. הכלי הזה לא עונה על שאלות בריאות. ענו עליה בעצמכם במילים פשוטות אם אפשר, או העבירו אותה למשפחה או לרופא של הילד."
+      }
+    },
+    "worry": {
+      "text": {
+        "en": "Thank you for telling me. Big feelings are okay. Let's talk about it with a grown-up you trust, who can listen and help.",
+        "ar": "شكراً لأنك أخبرتني. لا بأس بالمشاعر الكبيرة. هيا نتحدث عنها مع شخص كبير تثق به، يستطيع أن يسمعك ويساعدك.",
+        "he": "תודה שסיפרת לי. זה בסדר להרגיש רגשות גדולים. בואו נדבר על זה עם מבוגר שסומכים עליו, שיכול להקשיב ולעזור."
+      },
+      "for_adult": {
+        "en": "The child may be sharing a worry or a big feeling. Stay close, listen calmly and talk about it together. Do not promise how things will turn out. If the worry is about the child's safety, follow your kindergarten's safety procedure.",
+        "ar": "قد يشارك الطفل قلقاً أو شعوراً كبيراً. ابقوا قريبين، واستمعوا بهدوء، وتحدثوا عن الأمر معاً. لا تَعِدوا بما سيحدث. إذا كان القلق يتعلق بأمان الطفل، فاتبعوا إجراءات الأمان في الروضة.",
+        "he": "ייתכן שהילד משתף בדאגה או ברגש גדול. הישארו קרובים, הקשיבו בשקט ודברו על כך יחד. אל תבטיחו איך הדברים ייגמרו. אם הדאגה נוגעת לביטחון של הילד, פעלו לפי נוהל הבטיחות של הגן."
+      }
+    },
+    "not_sure": {
+      "text": {
+        "en": "Hmm, I'm not sure about that one. Let's find the answer together with a grown-up, maybe in a book.",
+        "ar": "همم، لستُ متأكداً من هذا. هيا نبحث عن الجواب معاً مع شخص كبير، ربما في كتاب.",
+        "he": "הממ, אני לא בטוח לגבי זה. בואו נחפש את התשובה יחד עם מבוגר, אולי בספר."
+      },
+      "for_adult": {
+        "en": "There is no reviewed answer for this question yet. You can look for the answer together in a children's book, or tell the child you will find out.",
+        "ar": "لا يوجد بعد جواب مراجَع لهذا السؤال. يمكنكم البحث عن الجواب معاً في كتاب للأطفال، أو إخبار الطفل بأنكم ستعرفون الجواب لاحقاً.",
+        "he": "עדיין אין תשובה שנבדקה לשאלה הזו. אפשר לחפש את התשובה יחד בספר ילדים, או להגיד לילד שתבררו."
+      }
+    }
+  },
+  "answers": [
+    {
+      "key": "leaves_fall",
+      "version": 1,
+      "topic": "nature",
+      "keywords": {
+        "en": ["leaves", "leaf", "autumn", "falling from the tree", "fall from the tree"],
+        "ar": ["اوراق", "ورق الشجر", "الخريف", "ورقة", "تتساقط"],
+        "he": ["עלים", "שלכת", "סתיו", "נושרים"]
+      },
+      "title": {"en": "Why do leaves fall from the trees?", "ar": "لماذا تتساقط أوراق الشجر؟", "he": "למה העלים נושרים מהעצים?"},
+      "answer": {
+        "en": "In autumn the days get shorter and colder. The tree gets ready to rest for the winter, so it lets its leaves go. In spring, new green leaves will grow again!",
+        "ar": "في الخريف تصبح الأيام أقصر وأبرد. الشجرة تستعدّ لترتاح في الشتاء، فتترك أوراقها تسقط. وفي الربيع تنمو لها أوراق خضراء جديدة!",
+        "he": "בסתיו הימים נעשים קצרים וקרים יותר. העץ מתכונן לנוח בחורף, ולכן הוא משחרר את העלים שלו. באביב יצמחו לו עלים ירוקים חדשים!"
+      },
+      "follow_up": {"en": "What colours can you see on the leaves outside?", "ar": "ما الألوان التي تراها على الأوراق في الخارج؟", "he": "אילו צבעים אתם רואים על העלים בחוץ?"},
+      "try_together": {
+        "en": "Go outside and collect three leaves. Which one is the biggest? Which one is the smallest?",
+        "ar": "اخرجوا معاً واجمعوا ثلاث أوراق. أيّها الأكبر؟ وأيّها الأصغر؟",
+        "he": "צאו החוצה ואספו שלושה עלים. איזה הכי גדול? איזה הכי קטן?"
+      }
+    },
+    {
+      "key": "sky_blue",
+      "version": 1,
+      "topic": "nature",
+      "keywords": {"en": ["sky", "blue sky"], "ar": ["السماء", "زرقاء"], "he": ["שמיים", "שמים", "כחולים"]},
+      "title": {"en": "Why is the sky blue?", "ar": "لماذا السماء زرقاء؟", "he": "למה השמיים כחולים?"},
+      "answer": {
+        "en": "Sunlight is made of many colours mixed together. When it shines through the air, the blue light spreads all over the sky, so that is the colour we see most. At sunset the sky can turn orange and pink!",
+        "ar": "ضوء الشمس مصنوع من ألوان كثيرة مخلوطة معاً. عندما يمرّ في الهواء، ينتشر اللون الأزرق في كل السماء، فنراه أكثر من غيره. وعند الغروب قد تصبح السماء برتقالية ووردية!",
+        "he": "אור השמש עשוי מהרבה צבעים מעורבבים. כשהוא עובר באוויר, האור הכחול מתפזר בכל השמיים, ולכן זה הצבע שאנחנו רואים הכי הרבה. בשקיעה השמיים יכולים להיות כתומים וורודים!"
+      },
+      "follow_up": {"en": "What colour was the sky this morning?", "ar": "ما لون السماء هذا الصباح؟", "he": "באיזה צבע היו השמיים הבוקר?"},
+      "try_together": {
+        "en": "Look at the sky together at different times of the day and draw the colours you see.",
+        "ar": "انظروا إلى السماء معاً في أوقات مختلفة من اليوم، وارسموا الألوان التي ترونها.",
+        "he": "הסתכלו יחד על השמיים בזמנים שונים ביום וציירו את הצבעים שראיתם."
+      }
+    },
+    {
+      "key": "rain",
+      "version": 1,
+      "topic": "water",
+      "keywords": {"en": ["rain", "raining", "clouds", "cloud"], "ar": ["المطر", "مطر", "تمطر", "الغيوم", "غيمة"], "he": ["גשם", "עננים", "ענן"]},
+      "title": {"en": "Where does rain come from?", "ar": "من أين يأتي المطر؟", "he": "מאיפה בא הגשם?"},
+      "answer": {
+        "en": "The sun warms the water in seas, rivers and puddles, and tiny bits of water float up into the air. High up they join together and make clouds. When the clouds get full and heavy, the water falls down as rain.",
+        "ar": "الشمس تدفّئ الماء في البحار والأنهار والبرك، فتصعد قطرات صغيرة جداً إلى الهواء. في الأعلى تتجمّع معاً وتصنع الغيوم. وعندما تمتلئ الغيوم وتثقل، ينزل الماء مطراً.",
+        "he": "השמש מחממת את המים בים, בנהרות ובשלוליות, וטיפות קטנטנות עולות לאוויר. למעלה הן מתחברות ויוצרות עננים. כשהעננים מתמלאים ונעשים כבדים, המים יורדים כגשם."
+      },
+      "follow_up": {"en": "Where do puddles go after the rain?", "ar": "إلى أين تذهب البرك بعد المطر؟", "he": "לאן נעלמות השלוליות אחרי הגשם?"},
+      "try_together": {
+        "en": "Put a cup outside on a rainy day and look together at how much water it caught.",
+        "ar": "ضعوا كوباً في الخارج في يوم ماطر، وانظروا معاً كم ماءً جمع.",
+        "he": "שימו כוס בחוץ ביום גשום ובדקו יחד כמה מים נאספו בה."
+      }
+    },
+    {
+      "key": "rainbow",
+      "version": 1,
+      "topic": "nature",
+      "keywords": {"en": ["rainbow", "rainbows"], "ar": ["قوس قزح", "قوس المطر"], "he": ["קשת", "קשת בענן"]},
+      "title": {"en": "How is a rainbow made?", "ar": "كيف يتكوّن قوس قزح؟", "he": "איך נוצרת קשת בענן?"},
+      "answer": {
+        "en": "A rainbow appears when the sun shines through tiny raindrops. Each drop splits the sunlight into its colours: red, orange, yellow, green, blue and purple. You can see a rainbow when the sun is behind you and the rain is in front of you.",
+        "ar": "يظهر قوس قزح عندما تشرق الشمس عبر قطرات مطر صغيرة جداً. كل قطرة تفرّق ضوء الشمس إلى ألوانه: الأحمر والبرتقالي والأصفر والأخضر والأزرق والبنفسجي. نرى قوس قزح عندما تكون الشمس خلفنا والمطر أمامنا.",
+        "he": "קשת נוצרת כשהשמש מאירה דרך טיפות גשם קטנטנות. כל טיפה מפרידה את אור השמש לצבעים שלו: אדום, כתום, צהוב, ירוק, כחול וסגול. רואים קשת כשהשמש מאחורינו והגשם מולנו."
+      },
+      "follow_up": {"en": "Which rainbow colour do you like best?", "ar": "أيّ لون في قوس قزح تحبّه أكثر؟", "he": "איזה צבע בקשת אתם הכי אוהבים?"},
+      "try_together": {
+        "en": "On a sunny day, spray water gently with your back to the sun and look for a small rainbow.",
+        "ar": "في يوم مشمس، رشّوا الماء بلطف وظهركم إلى الشمس، وابحثوا عن قوس قزح صغير.",
+        "he": "ביום שמשי, רססו מים בעדינות כשהגב שלכם אל השמש, וחפשו קשת קטנה."
+      }
+    },
+    {
+      "key": "moon_shape",
+      "version": 1,
+      "topic": "nature",
+      "keywords": {"en": ["moon"], "ar": ["القمر", "قمر"], "he": ["ירח"]},
+      "title": {"en": "Why does the moon change its shape?", "ar": "لماذا يتغيّر شكل القمر؟", "he": "למה הירח משנה את הצורה שלו?"},
+      "answer": {
+        "en": "The moon does not really change. The sun lights up one side of the moon, and as the moon travels around the Earth, we see a different part of the lit side each night. That is why it looks round, then like a smile, then round again.",
+        "ar": "القمر لا يتغيّر حقاً. الشمس تضيء جانباً من القمر، وبينما يدور القمر حول الأرض نرى كل ليلة جزءاً مختلفاً من الجانب المضيء. لذلك يبدو مستديراً، ثم مثل ابتسامة، ثم مستديراً من جديد.",
+        "he": "הירח לא באמת משתנה. השמש מאירה צד אחד של הירח, וכשהירח מסתובב סביב כדור הארץ אנחנו רואים בכל לילה חלק אחר מהצד המואר. לכן הוא נראה עגול, אחר כך כמו חיוך, ואז שוב עגול."
+      },
+      "follow_up": {"en": "What shape was the moon the last time you saw it?", "ar": "ما شكل القمر آخر مرة رأيته؟", "he": "באיזו צורה היה הירח בפעם האחרונה שראיתם אותו?"},
+      "try_together": {
+        "en": "Look at the moon together for a few evenings and draw its shape each time.",
+        "ar": "انظروا إلى القمر معاً عدة أمسيات، وارسموا شكله في كل مرة.",
+        "he": "הסתכלו יחד על הירח כמה ערבים וציירו את הצורה שלו בכל פעם."
+      }
+    },
+    {
+      "key": "sun_at_night",
+      "version": 1,
+      "topic": "nature",
+      "keywords": {"en": ["sun", "night", "dark"], "ar": ["الشمس", "الليل", "ليل"], "he": ["שמש", "לילה"]},
+      "title": {"en": "Where does the sun go at night?", "ar": "إلى أين تذهب الشمس في الليل؟", "he": "לאן הולכת השמש בלילה?"},
+      "answer": {
+        "en": "The sun does not go away. The Earth is like a big ball that slowly turns around. When our side turns away from the sun, it is night for us, and the sun is shining on children on the other side of the world.",
+        "ar": "الشمس لا تذهب بعيداً. الأرض مثل كرة كبيرة تدور ببطء. عندما يدور جانبنا بعيداً عن الشمس يصبح الليل عندنا، وتكون الشمس مشرقة على أطفال في الجانب الآخر من العالم.",
+        "he": "השמש לא הולכת לשום מקום. כדור הארץ הוא כמו כדור גדול שמסתובב לאט. כשהצד שלנו פונה הצידה מהשמש, אצלנו לילה, והשמש מאירה לילדים בצד השני של העולם."
+      },
+      "follow_up": {"en": "What do you like to do when it gets dark?", "ar": "ماذا تحبّ أن تفعل عندما يحلّ الظلام؟", "he": "מה אתם אוהבים לעשות כשמחשיך?"},
+      "try_together": {
+        "en": "Use a lamp as the sun and a ball as the Earth. Turn the ball slowly and watch day and night.",
+        "ar": "استعملوا مصباحاً كأنه الشمس وكرة كأنها الأرض. أديروا الكرة ببطء وشاهدوا النهار والليل.",
+        "he": "השתמשו במנורה בתור שמש ובכדור בתור כדור הארץ. סובבו את הכדור לאט וראו יום ולילה."
+      }
+    },
+    {
+      "key": "plants_grow",
+      "version": 1,
+      "topic": "nature",
+      "keywords": {
+        "en": ["plant", "plants", "seed", "seeds", "grow", "flower", "flowers"],
+        "ar": ["نبات", "النباتات", "بذرة", "البذور", "تنمو", "زهرة", "ازهار"],
+        "he": ["צמח", "זרע", "זרעים", "גדלים", "פרח"]
+      },
+      "title": {"en": "How do plants grow?", "ar": "كيف تنمو النباتات؟", "he": "איך צמחים גדלים?"},
+      "answer": {
+        "en": "A plant starts as a tiny seed. With soil, water and sunlight, the seed opens, roots grow down and a little green shoot grows up. Every day it grows a bit more, until it has leaves and sometimes flowers.",
+        "ar": "يبدأ النبات بذرة صغيرة جداً. مع التراب والماء وضوء الشمس تنفتح البذرة، فتنمو الجذور إلى الأسفل وينمو برعم أخضر صغير إلى الأعلى. وكل يوم يكبر قليلاً حتى تصبح له أوراق، وأحياناً أزهار.",
+        "he": "צמח מתחיל מזרע קטנטן. עם אדמה, מים ואור שמש הזרע נפתח, שורשים גדלים למטה ונבט ירוק קטן גדל למעלה. בכל יום הוא גדל עוד קצת, עד שיש לו עלים ולפעמים גם פרחים."
+      },
+      "follow_up": {"en": "What would you like to plant?", "ar": "ماذا تحبّ أن تزرع؟", "he": "מה הייתם רוצים לשתול?"},
+      "try_together": {
+        "en": "Put a bean on wet cotton wool in a cup and look at it together every day.",
+        "ar": "ضعوا حبّة فاصولياء على قطن مبلول في كوب، وانظروا إليها معاً كل يوم.",
+        "he": "שימו שעועית על צמר גפן רטוב בכוס והסתכלו עליה יחד כל יום."
+      }
+    },
+    {
+      "key": "birds_fly",
+      "version": 1,
+      "topic": "animals",
+      "keywords": {
+        "en": ["bird", "birds", "fly", "flying", "wings"],
+        "ar": ["طير", "الطيور", "طائر", "تطير", "اجنحة"],
+        "he": ["ציפור", "ציפורים", "עפות", "עף", "כנפיים"]
+      },
+      "title": {"en": "How do birds fly?", "ar": "كيف تطير الطيور؟", "he": "איך ציפורים עפות?"},
+      "answer": {
+        "en": "Birds have light bodies and strong wings covered with feathers. When they flap their wings, they push the air down, and the air lifts them up. Some birds can glide for a long time without flapping at all!",
+        "ar": "للطيور أجسام خفيفة وأجنحة قوية مغطّاة بالريش. عندما ترفرف بأجنحتها تدفع الهواء إلى الأسفل، فيرفعها الهواء إلى الأعلى. وبعض الطيور تستطيع أن تنساب في الهواء وقتاً طويلاً من دون أن ترفرف!",
+        "he": "לציפורים יש גוף קל וכנפיים חזקות מכוסות בנוצות. כשהן מנפנפות בכנפיים הן דוחפות את האוויר למטה, והאוויר מרים אותן למעלה. יש ציפורים שיכולות לדאות הרבה זמן בלי לנפנף בכלל!"
+      },
+      "follow_up": {"en": "Which birds have you seen near your home?", "ar": "ما الطيور التي رأيتها قرب بيتك؟", "he": "אילו ציפורים ראיתם ליד הבית?"},
+      "try_together": {
+        "en": "Stand quietly outside together and watch a bird. Does it flap or glide?",
+        "ar": "قفوا معاً بهدوء في الخارج وراقبوا طائراً. هل يرفرف أم ينساب؟",
+        "he": "עמדו יחד בשקט בחוץ והסתכלו על ציפור. היא מנפנפת או דואה?"
+      }
+    },
+    {
+      "key": "cats_purr",
+      "version": 1,
+      "topic": "animals",
+      "keywords": {
+        "en": ["cat", "cats", "purr", "purring", "kitten", "kittens"],
+        "ar": ["قطة", "القطط", "قط", "تخرخر", "خرخرة"],
+        "he": ["חתול", "מגרגר", "גרגור", "חתלתול"]
+      },
+      "title": {"en": "Why do cats purr?", "ar": "لماذا تخرخر القطط؟", "he": "למה חתולים מגרגרים?"},
+      "answer": {
+        "en": "Cats often purr when they feel calm and cosy, like when someone strokes them gently. Purring is one of the ways a cat talks. Kittens purr to tell their mother they are close by.",
+        "ar": "القطط تخرخر غالباً عندما تشعر بالهدوء والدفء، مثل عندما يمسح عليها أحد بلطف. الخرخرة طريقة من طرق كلام القطة. والقطط الصغيرة تخرخر لتقول لأمّها إنها قريبة منها.",
+        "he": "חתולים מגרגרים לרוב כשהם מרגישים רגועים ונעים להם, למשל כשמלטפים אותם בעדינות. גרגור הוא אחת הדרכים שבהן חתול מדבר. גורים מגרגרים כדי להגיד לאמא שלהם שהם קרובים."
+      },
+      "follow_up": {"en": "What other sounds can animals make?", "ar": "ما الأصوات الأخرى التي تصدرها الحيوانات؟", "he": "אילו עוד קולות חיות משמיעות?"},
+      "try_together": {
+        "en": "Take turns making animal sounds and guessing the animal.",
+        "ar": "تبادلوا الأدوار في تقليد أصوات الحيوانات وتخمين الحيوان.",
+        "he": "עשו בתורות קולות של חיות ונחשו איזו חיה זו."
+      }
+    },
+    {
+      "key": "ice_melts",
+      "version": 1,
+      "topic": "water",
+      "keywords": {
+        "en": ["ice", "melt", "melts", "melting", "freeze", "frozen"],
+        "ar": ["ثلج", "جليد", "يذوب", "تذوب"],
+        "he": ["קרח", "נמס", "להקפיא", "קפוא"]
+      },
+      "title": {"en": "Why does ice melt?", "ar": "لماذا يذوب الثلج؟", "he": "למה קרח נמס?"},
+      "answer": {
+        "en": "Ice is water that got so cold it became hard. When ice gets warm, in your hand or in the sun, it turns back into water. If you put the water in the freezer, it becomes ice again!",
+        "ar": "الثلج هو ماء أصبح بارداً جداً فصار صلباً. عندما يدفأ الثلج، في يدك أو تحت الشمس، يعود ماءً. وإذا وضعنا الماء في المجمّد يصبح ثلجاً من جديد!",
+        "he": "קרח הוא מים שהתקררו כל כך שהם נעשו קשים. כשקרח מתחמם, ביד או בשמש, הוא חוזר להיות מים. ואם שמים את המים במקפיא, הם הופכים שוב לקרח!"
+      },
+      "follow_up": {"en": "Where do you think ice melts faster, in the sun or in the shade?", "ar": "أين تظنّ أن الثلج يذوب أسرع، في الشمس أم في الظل؟", "he": "איפה לדעתכם קרח נמס מהר יותר, בשמש או בצל?"},
+      "try_together": {
+        "en": "Put one ice cube in the sun and one in the shade, and check together which one melts first.",
+        "ar": "ضعوا مكعّب ثلج في الشمس وآخر في الظل، وانظروا معاً أيّهما يذوب أولاً.",
+        "he": "שימו קוביית קרח אחת בשמש ואחת בצל, ובדקו יחד איזו נמסה קודם."
+      }
+    },
+    {
+      "key": "cars_move",
+      "version": 1,
+      "topic": "cars_transportation",
+      "keywords": {
+        "en": ["car", "cars", "engine", "wheels", "bus", "truck"],
+        "ar": ["سيارة", "السيارات", "سيارات", "محرك", "عجلات", "حافلة", "شاحنة"],
+        "he": ["מכונית", "מכוניות", "מנוע", "גלגלים", "אוטובוס", "משאית"]
+      },
+      "title": {"en": "How do cars move?", "ar": "كيف تتحرّك السيارات؟", "he": "איך מכוניות נוסעות?"},
+      "answer": {
+        "en": "A car has an engine that makes the wheels turn. Some engines use fuel and some use electricity from a battery. The driver uses the steering wheel to choose the way and the brakes to stop safely.",
+        "ar": "في السيارة محرّك يجعل العجلات تدور. بعض المحرّكات تعمل بالوقود، وبعضها بالكهرباء من بطارية. والسائق يستعمل المقود ليختار الطريق، والمكابح ليتوقّف بأمان.",
+        "he": "במכונית יש מנוע שגורם לגלגלים להסתובב. יש מנועים שעובדים על דלק ויש שעובדים על חשמל מסוללה. הנהג משתמש בהגה כדי לבחור את הדרך ובבלמים כדי לעצור בבטחה."
+      },
+      "follow_up": {"en": "If you could drive any vehicle, which one would you choose?", "ar": "لو استطعت أن تقود أيّ مركبة، ماذا تختار؟", "he": "אם הייתם יכולים לנהוג בכל כלי רכב, מה הייתם בוחרים?"},
+      "try_together": {
+        "en": "Roll a toy car down a slope made from a book, then make the slope higher. What happens?",
+        "ar": "دحرجوا سيارة لعبة على منحدر من كتاب، ثم ارفعوا المنحدر أكثر. ماذا يحدث؟",
+        "he": "גלגלו מכונית צעצוע במורד מדרון שעשוי מספר, ואז הגביהו את המדרון. מה קורה?"
+      }
+    }
+  ]
+}

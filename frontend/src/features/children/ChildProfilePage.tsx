@@ -18,6 +18,7 @@ import {
 import { TeacherJourneyCard } from "@/features/family";
 import { NextStepsCard } from "@/features/next-steps";
 import { PeopleCard } from "@/features/people";
+import { TopicsCard } from "@/features/questions";
 import { pick } from "@/i18n/config";
 import { useMyKindergartens } from "@/lib/kindergarten";
 import { useI18n } from "@/i18n/I18nProvider";
@@ -163,6 +164,8 @@ function StaffOverview({ child }: { child: ChildStaffView }) {
       <NextStepsCard childId={child.id} />
 
       <TeacherJourneyCard childId={child.id} />
+
+      <TopicsCard childId={child.id} childName={displayName(child)} />
 
       <div className="grid gap-5 lg:grid-cols-2">
         <RecentCard child={child} />
