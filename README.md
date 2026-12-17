@@ -66,7 +66,7 @@ bash deploy/ci/remote-test.sh my-change backend -k test_content -x
 bash deploy/ci/remote-test.sh my-change frontend
 ```
 
-- **Where to run it:** from Git Bash or any bash shell with SSH access to the server. `KS_HOST` and `KS_KEY` override the defaults in the script; the default key is `~/.ssh/kidsphere_deploy`.
+- **Where to run it:** from Git Bash or any bash shell with SSH access to the server. `KS_HOST` (the server, e.g. `root@<server-ip>`) is required; `KS_KEY` defaults to `~/.ssh/kidsphere_deploy`.
 - **Label:** use `[a-z0-9-]+`.
 - **What is uploaded:** the working tree of `backend/`, `frontend/` and `deploy/`, meaning tracked and untracked files minus ignored ones. Uncommitted changes are therefore tested.
 - **Backend:** pytest runs against the throwaway database `kidsphere_test`, with no AI key set.

@@ -1,6 +1,6 @@
 # Deploying KidSphere
 
-The app runs on one Ubuntu server: nginx, systemd, PostgreSQL and a Python venv. There is no Docker. All the scripts here are plain bash and run as root on the server. You start them from Git Bash on Windows (or any bash with SSH). The SSH target and key come from `KS_HOST` and `KS_KEY`; the defaults are in the scripts, and the default key is `~/.ssh/kidsphere_deploy`.
+The app runs on one Ubuntu server: nginx, systemd, PostgreSQL and a Python venv. There is no Docker. All the scripts here are plain bash and run as root on the server. You start them from Git Bash on Windows (or any bash with SSH). The SSH target and key come from `KS_HOST` and `KS_KEY`. `KS_HOST` is required (there is no default host: 185.229.226.37 no longer runs KidSphere); the default key is `~/.ssh/kidsphere_deploy`.
 
 | File | Purpose |
 |---|---|

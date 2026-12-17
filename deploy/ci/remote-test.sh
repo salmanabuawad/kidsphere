@@ -24,7 +24,7 @@ shift $(( $# >= 2 ? 2 : 1 ))
 [[ $LABEL =~ ^[a-z0-9-]+$ ]] || { echo "label must be [a-z0-9-]+" >&2; exit 2; }
 [[ $MODE =~ ^(backend|frontend|all)$ ]] || { echo "mode must be backend|frontend|all" >&2; exit 2; }
 
-HOST=${KS_HOST:-root@185.229.226.37}
+HOST=${KS_HOST:?set KS_HOST to the KidSphere server, e.g. KS_HOST=root@<server-ip> (the old default 185.229.226.37 no longer runs KidSphere)}
 KEY=${KS_KEY:-$HOME/.ssh/kidsphere_deploy}
 SSH=(ssh -i "$KEY" -o ServerAliveInterval=30 "$HOST")
 

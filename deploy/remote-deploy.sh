@@ -9,7 +9,7 @@
 # deployed) to /var/www/kidsphere/releases/<sha> and runs deploy/deploy.sh there.
 set -euo pipefail
 
-HOST=${KS_HOST:-root@185.229.226.37}
+HOST=${KS_HOST:?set KS_HOST to the KidSphere server, e.g. KS_HOST=root@<server-ip> (the old default 185.229.226.37 no longer runs KidSphere)}
 KEY=${KS_KEY:-$HOME/.ssh/kidsphere_deploy}
 INSTALL=0
 [[ ${1:-} == --install ]] && INSTALL=1
